@@ -521,10 +521,10 @@ class DeveloperProfile
               </a>
               <a href="tel:+917020471054"><Phone size={17} /> +91 7020471054</a>
               <a href="mailto:pawark485@gmail.com"><Mail size={17} /> pawark485@gmail.com</a>
-              <a href="https://linkedin.com/in/kiran-pawar-8b5401184" target="_blank" rel="noreferrer">
+              <a href="https://www.linkedin.com/in/kiran-pawar-8b5401184" target="_blank" rel="noreferrer">
                 <Linkedin size={17} /> LinkedIn Profile
               </a>
-              <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">
+              <a href="https://github.com/Kiranpawar07/learning-projects" target="_blank" rel="noreferrer">
                 <Github size={17} /> GitHub Profile
               </a>
             </div>
