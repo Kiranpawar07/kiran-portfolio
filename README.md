@@ -33,3 +33,8 @@ Open `src/App.jsx` and replace:
 ## Free hosting
 
 Deploy using Vercel or Netlify after uploading the project to GitHub.
+
+
+## git add .
+## git commit -m "Update resume"
+## git push
